@@ -116,6 +116,90 @@ python3 dotloop_agent.py tools     # list Cotlet.dev tools
 python3 dotloop_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Dotloop
+
+These are real jobs Dotloop users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Dotloop account.
+
+### Deadlines and signatures
+
+#### Can AI list every contingency and closing date in my open Dotloop loops?
+
+Yes. Dotloop on Zapier starts on a new loop, not on dates. With Cotlet, ChatGPT or Claude reads the Loop Tasks in each open loop in your signed-in Dotloop account and lists contingency and closing dates for the next 14 days, grouped by loop.
+
+Ask your agent: "List every contingency and closing date in my open Dotloop loops for the next 14 days, grouped by loop."
+
+As an API endpoint: Yes. Save the date list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to add the dates to Google Calendar or a sheet.
+
+#### Which documents in my Dotloop loops have waited for signatures more than 2 days, and can AI draft the reminders?
+
+Yes. With Cotlet, ChatGPT or Claude opens the Documents of each loop in your signed-in Dotloop account, lists those still waiting for a signature for more than 2 days and drafts a reminder to each signer. Nothing is sent until you say yes.
+
+Ask your agent: "Which documents in my Dotloop loops have waited for signatures more than 2 days? Draft a reminder to each signer. Send nothing yet."
+
+As an API endpoint: Yes. Save the unsigned document list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get it by email.
+
+#### Can AI start a Dotloop loop with my buyer broker agreement and send it for signature?
+
+Partly. With Cotlet, your agent creates the loop in Dotloop, applies your buyer agreement template and fills in the buyer. It stops before sending: sending for signature stays with you in Dotloop. Nothing is created until you say yes.
+
+Ask your agent: "Start a Dotloop loop with my buyer broker agreement for this new buyer and apply my template. Stop before anything is sent for signature."
+
+### Loops, review and offers
+
+#### Can AI tell me what is missing in my Dotloop loops before the broker reviews them?
+
+Yes. With Cotlet, your agent opens each loop in your signed-in Dotloop account, checks the documents and signatures against the list you give as required and tells you what is missing before you click Submit for Review. Nothing changes in Dotloop.
+
+Ask your agent: "Which of my Dotloop loops are missing required documents or signatures before I submit them for review? List the missing items per loop."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to get the list of loops that need items.
+
+#### How do I create a Dotloop loop from a row in my sheet and apply my purchase template?
+
+Yes. With Cotlet, your agent reads the buyers, price and dates from your sheet row, creates the loop in your signed-in Dotloop account and applies your purchase template from Loop Templates. It stops before sending. Nothing is created until you say yes.
+
+Ask your agent: "Create a Dotloop loop for 123 Main St from this row: buyers, price and dates. Apply my purchase template. Stop before sending."
+
+As an API endpoint: Yes. Save the loop creation as an endpoint in Cotlet that takes an address, buyers and dates, then call it from n8n, Make or Zapier when a row is added.
+
+#### Can AI compare all the offers in a Dotloop loop on my listing?
+
+Yes. With Cotlet, ChatGPT or Claude reads the offers in the listing loop in your signed-in Dotloop account and puts price, financing, contingencies and close date side by side, one row per offer. Nothing changes in Dotloop.
+
+Ask your agent: "Compare all offers in the Dotloop loop for 45 Oak Ave: price, financing, contingencies and close date."
+
+### Reports and your data
+
+#### How do I get my closed Dotloop loops into a sheet with price, close date and commission?
+
+Yes. With Cotlet, your agent reads this month's closed loops in your signed-in Dotloop account, including the Reporting screen, and fills a sheet with price, close date and commission. Nothing changes in Dotloop.
+
+Ask your agent: "Put my Dotloop loops closed this month in a sheet with price, close date and commission."
+
+As an API endpoint: Yes. Save the closed loops read as an endpoint in Cotlet and call it at month end from n8n, Make or Zapier to fill Google Sheets.
+
+#### How do I download all my signed documents from Dotloop into folders by address?
+
+Partly. Dotloop prints or downloads documents loop by loop. With Cotlet, your agent goes through your 2026 loops and downloads the signed documents into folders by address. Loops that belong to your brokerage may need its release before you can keep them.
+
+Ask your agent: "Download all signed documents from my 2026 Dotloop loops into folders named by property address."
+
+#### Can I export my contacts from Dotloop?
+
+Yes. With Cotlet, your agent reads the participants of your loops in your signed-in Dotloop account and gives you one list with name, role, email and phone as a CSV or a Google Sheet. Nothing changes in Dotloop.
+
+Ask your agent: "List every participant in my Dotloop loops with name, role, email and phone, and give me one CSV."
+
+As an API endpoint: Yes. Save the contact read as an endpoint in Cotlet that returns participants with role and email, and call it from n8n, Make or Zapier to keep your CRM list current.
+
+#### Does Dotloop integrate with Follow Up Boss, and can AI move my deals between them?
+
+Partly. Dotloop's help centre describes a Follow Up Boss sync through API Nation. For a one-off job, Cotlet lets your agent read your loops in Dotloop and add or update the matching people in Follow Up Boss, both signed in in your Cloud Browser. Nothing is added until you say yes.
+
+Ask your agent: "Take my Dotloop loops closed this month and add each client to Follow Up Boss with the address and close date. Show me the list first."
+
+As an API endpoint: Yes. Save the closed loop read as an endpoint in Cotlet and call it from n8n, Make or Zapier to update Follow Up Boss.
+
 ## Questions from Dotloop users
 
 **Does Dotloop have an API?**
