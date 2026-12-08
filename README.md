@@ -140,7 +140,7 @@ As an API endpoint: Yes. Save the unsigned document list as an endpoint in Cotle
 
 #### Can AI start a Dotloop loop with my buyer broker agreement and send it for signature?
 
-Partly. With Cotlet, your agent creates the loop in Dotloop, applies your buyer agreement template and fills in the buyer. It stops before sending: sending for signature stays with you in Dotloop. Nothing is created until you say yes.
+Yes. With Cotlet, your agent creates the loop in Dotloop, applies your buyer agreement template, fills in the buyer and sends it for signature. Nothing is sent until you say yes. After that, Cotlet does each new buyer the same way.
 
 Ask your agent: "Start a Dotloop loop with my buyer broker agreement for this new buyer and apply my template. Stop before anything is sent for signature."
 
@@ -194,7 +194,7 @@ As an API endpoint: Yes. Save the contact read as an endpoint in Cotlet that ret
 
 #### Does Dotloop integrate with Follow Up Boss, and can AI move my deals between them?
 
-Partly. Dotloop's help centre describes a Follow Up Boss sync through API Nation. For a one-off job, Cotlet lets your agent read your loops in Dotloop and add or update the matching people in Follow Up Boss, both signed in in your Cloud Browser. Nothing is added until you say yes.
+Yes. Dotloop's help centre describes a Follow Up Boss sync through API Nation. With Cotlet, an automation reads your loops every hour in the cloud and adds or updates the matching people in Follow Up Boss, both signed in. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Take my Dotloop loops closed this month and add each client to Follow Up Boss with the address and close date. Show me the list first."
 
