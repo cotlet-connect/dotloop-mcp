@@ -180,7 +180,7 @@ As an API endpoint: Yes. Save the closed loops read as an endpoint in Cotlet and
 
 #### How do I download all my signed documents from Dotloop into folders by address?
 
-Partly. Dotloop prints or downloads documents loop by loop. With Cotlet, your agent goes through your 2026 loops and downloads the signed documents into folders by address. Loops that belong to your brokerage may need its release before you can keep them.
+Yes. Dotloop prints or downloads documents loop by loop. With Cotlet, your agent goes through your 2026 loops in your signed-in account and downloads the signed documents into folders by address. Loops that belong to your brokerage may need its release before you can keep them.
 
 Ask your agent: "Download all signed documents from my 2026 Dotloop loops into folders named by property address."
 
